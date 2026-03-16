@@ -14,17 +14,17 @@ export class App {
   myDeck: Card[] = [...deck];
   currentCard?: Card;
 
-  constructor(){
+  constructor() {
     this.comprar();
   }
-  
-  public comprar(){
-    if (this.myDeck.length > 0){
+
+  public comprar() {
+    if (this.myDeck.length > 0) {
       this.currentCard = this.myDeck.pop();
     }
   }
 
-  public reiniciar(){
+  public reiniciar() {
     this.myDeck = [...deck];
     this.currentCard = this.myDeck.pop();
   }
