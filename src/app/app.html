@@ -1,0 +1,13 @@
+<div class="container">
+  <div class="deck-container">
+    <div class="deck">
+      {{ currentCard?.description }}
+    </div>
+
+    <div class="buttons-deck">
+      <button class="next" (click)="comprar()">Próximo</button>
+      <button class="reset" (click)="reiniciar()">Reiniciar</button>
+    </div>
+  </div>
+</div>
+<router-outlet />

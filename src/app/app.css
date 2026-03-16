@@ -1,0 +1,41 @@
+.container{
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.deck-container{
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.deck{
+    width: 400px;
+    aspect-ratio: 7 / 4;
+    background-color: blueviolet;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 20pt;
+    font-weight: 500;
+    display: flex;
+    text-align: center;
+    align-items: center;
+
+    border-radius: 12px;
+    padding: 20px;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+.buttons-deck{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+button{
+    min-width: 30%;
+    padding: 10px ;
+    border-radius: 15px;
+}
